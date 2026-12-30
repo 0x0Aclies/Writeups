@@ -2,7 +2,7 @@
 
 This time the method is Passive crawling using burp 
 
-The idea is not every endpoint appear in the ui sometimes there are inside the site files, sometimes while you are browsing the site and try make some clicks then return to your crawler tool, sometimes you need a wordlist 
+The idea is not every endpoint appear in the ui sometimes there are inside the site files, sometimes while you are browsing the site and try make some clicks then return to your crawler tool, sometimes you need a wordlist or advanced fuzzing all of those serve our goal
 
 our mission is to find the undocumented endpoint via passive crawling
 
