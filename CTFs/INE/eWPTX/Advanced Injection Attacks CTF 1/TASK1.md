@@ -24,7 +24,7 @@ try 2-1 this didn't break the logic , there is no error
 
 =============================================================================================================
 
-here we broke the syntax again 
+here we break the syntax again 
 
 ![05_term](images/task1/05_term.png)
 
