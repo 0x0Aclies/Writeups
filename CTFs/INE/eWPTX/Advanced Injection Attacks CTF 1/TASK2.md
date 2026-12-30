@@ -1,61 +1,61 @@
 # Task 2
 
-<!-- Write your intro here -->
+From the description i can determine this time it's a blind based in the search endpoint
 
 ![01_task](images/task2/01_task.png)
 
 =============================================================================================================
 
-<!-- Write step 2 here -->
+make an expected request 
 
 ![02_term](images/task2/02_term.png)
 
 =============================================================================================================
 
-<!-- Write step 3 here -->
+try a union query to validate it , if you asked about the a after the (--) comment i searched and i found in some data bases payloads you need to add a char after the comment to make it executable and if you remove it the payload will not work  , if you asked for why 3 values after the union word cuz the number of retrieved tables after the union must equal to the number of retrieved tables before it
 
 ![03_web](images/task2/03_web.png)
 
 =============================================================================================================
 
-<!-- Write step 4 here -->
+in our queries we use hex() and hex values to bypass some filters ,here we need to know the data base name
 
 ![04_web](images/task2/04_web.png)
 
 =============================================================================================================
 
-<!-- Write step 5 here -->
+here we need to know the table name
 
 ![05_web](images/task2/05_web.png)
 
 =============================================================================================================
 
-<!-- Write step 6 here -->
+here we need to know the column name
 
 ![06_web](images/task2/06_web.png)
 
 =============================================================================================================
 
-<!-- Write step 7 here -->
+convert the DB name to ASCII
 
 ![07_web](images/task2/07_web.png)
 
 =============================================================================================================
 
-<!-- Write step 8 here -->
+convert the table name to ASCII
 
 ![08_web](images/task2/08_web.png)
 
 =============================================================================================================
 
-<!-- Write step 9 here -->
+convert the column name to ASCII
 
 ![09_web](images/task2/09_web.png)
 
 =============================================================================================================
 
-<!-- Write step 10 here -->
+extract the flag 
 
 ![10_flag](images/task2/10_flag.png)
 
-<!-- Write your takeaway here -->
+Nice , Bye
