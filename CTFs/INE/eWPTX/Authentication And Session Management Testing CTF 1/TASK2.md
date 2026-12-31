@@ -2,6 +2,10 @@
 
 this challenge combine with recon and weak authorization vulnerabilities , Our goal is to access the admin panel 
 
+
+![01_task](images/task3/01_task.png)
+
+=============================================================================================================
 let's visit directly 
 
 ![01_term](images/task2/01_term.png)
