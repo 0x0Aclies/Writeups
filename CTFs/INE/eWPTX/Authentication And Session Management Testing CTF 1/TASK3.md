@@ -1,11 +1,5 @@
 # Task 3
 
-<!-- Write your intro here -->
-
-![01_task](images/task3/01_task.png)
-
-=============================================================================================================
-
 <!-- Write step 2 here -->
 
 ![02_flag](images/task3/02_flag.png)
