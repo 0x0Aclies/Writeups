@@ -30,18 +30,14 @@ got the flag
 
 =============================================================================================================
 
-
+also try *auth admin* = 1
 
 ![05_burp](images/task2/05_burp.png)
 
-
+nice also worked 
 
 =============================================================================================================
 
-also try *auth admin* = 1
-
 ![06_done](images/task2/06_done.png)
-
-nice also worked 
 
 Bye hackers 
