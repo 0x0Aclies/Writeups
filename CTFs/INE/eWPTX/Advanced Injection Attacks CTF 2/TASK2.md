@@ -1,6 +1,6 @@
 # Task 2
 
-actually from the description we solve it 😂 JSON payload , non-relational (document store), Authentication Bypass very obvious , It is a NO SQLI  
+actually from the description we solve it 😂 JSON payload , non-relational (document store), Authentication Bypass, very obvious It is a NO SQLI  
 
 ![01_task](images/task2/01_task.png)
 
