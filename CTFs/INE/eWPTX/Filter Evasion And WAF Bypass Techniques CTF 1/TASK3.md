@@ -1,6 +1,6 @@
 # Task 3
 
-<!-- Write your intro here -->
+this time the WAF uses more technique to refuse the payload so we will try a wordlist also you can try polyglot
 
 ![01_task](images/task3/01_task.png)
 
