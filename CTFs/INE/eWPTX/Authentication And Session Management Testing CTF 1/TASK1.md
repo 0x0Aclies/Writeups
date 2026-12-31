@@ -1,6 +1,6 @@
 # Task 1
 
-username enumeration task you just we try to show the difference responses untill find the statement or the word that you will use to match the actual usernames so firstly you will try (unknown names, passwords) , (known name,unknown password) or both unknowns the idea behind this technique also used in another attacks specially injection attaks more specially blind based 
+username enumeration task you just try to show the difference responses untill find the statement or the word that you will use to match the actual usernames so firstly you will try (unknown names, passwords) , (known name,unknown password) or both unknowns the idea behind this technique also used in another attacks specially injection attaks more specially blind based 
 
 first look at api doc to gathering useful information 
 
