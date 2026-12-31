@@ -1,6 +1,6 @@
 # Task 5
 
-this task also needs from us to extract a key from IPA files (IOS APPS)
+this task also needs from us to extract a key from IPA files (IOS APPs)
 
 ![01_task](images/task5/01_task.png)
 
