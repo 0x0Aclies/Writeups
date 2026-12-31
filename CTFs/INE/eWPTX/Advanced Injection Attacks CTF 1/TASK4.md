@@ -1,48 +1,44 @@
 # Task 4
 
-<!-- Write your intro here -->
+This time is very different cuz it tells us (fixed binary response) this means we will never depend on the output also (one request is fired silently ) this means the type is time based SQLI we will depend on the difference in the time to find it but i will use the sqlmap to automate this process and find the injection point.
 
 ![01_task](images/task4/01_task.png)
 
 =============================================================================================================
 
-<!-- Write step 2 here -->
+firstly let's find the exact endpoint from the js files 
 
 ![02_src](images/task4/02_src.png)
 
+yes found it it's /api/log.php
+
 =============================================================================================================
 
-<!-- Write step 3 here -->
+we will put the risk and level options to 3 to avoid wasting time and take a block from the WAF, also the technique is time based 
 
 ![03_term](images/task4/03_term.png)
 
 =============================================================================================================
 
-<!-- Write step 4 here -->
+Oh, injectable and we found 4 DBs one of them called flags_time 
 
 ![04_term](images/task4/04_term.png)
 
 =============================================================================================================
 
-<!-- Write step 5 here -->
-
-![05_term](images/task4/05_term.png)
-
-=============================================================================================================
-
-<!-- Write step 6 here -->
+Show the tables and we found a table called flag4
 
 ![06_term](images/task4/06_term.png)
 
 =============================================================================================================
 
-<!-- Write step 7 here -->
+let's dump this DB
 
 ![07_term](images/task4/07_term.png)
 
 =============================================================================================================
 
-<!-- Write step 8 here -->
+we found the flag and finished this challenge 
 
 ![08_flag](images/task4/08_flag.png)
 
