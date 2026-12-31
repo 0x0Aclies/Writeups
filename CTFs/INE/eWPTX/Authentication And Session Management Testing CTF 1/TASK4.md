@@ -18,20 +18,20 @@ let's try to enter the page and write any otp (4 digits easy and fast to brute f
 
 =============================================================================================================
 
-<!-- Write step 9 here -->
+we need to guess the otp from 0000 to 9999 we can make this using burp (will take years in community edition 🤣) or zap proxy but i will use a custom script to automate everything and retrieve the flag directly no need to hard work 
 
 ![09_term](images/task4/09_term.png)
 
 =============================================================================================================
 
-<!-- Write step 10 here -->
+got the OTP and the flag after it
 
 ![10_flag](images/task4/10_flag.png)
 
 =============================================================================================================
 
-<!-- Write step 11 here -->
+submitted
 
 ![11_done](images/task4/11_done.png)
 
-<!-- Write your takeaway here -->
+done
