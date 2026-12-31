@@ -1,26 +1,14 @@
 # Task 4
 
-<!-- Write your intro here -->
+this task about bypassing the OTP (there is no rate limit) = brute force attack
 
 ![01_task](images/task4/01_task.png)
 
 =============================================================================================================
 
-<!-- Write step 2 here -->
-
-![02_burp](images/task4/02_burp.png)
-
-=============================================================================================================
-
-<!-- Write step 3 here -->
+after we enter the admin dashboard we need to verify our access through the OTP  (multi factor auth)
 
 ![03_web](images/task4/03_web.png)
-
-=============================================================================================================
-
-<!-- Write step 4 here -->
-
-![04_src](images/task4/04_src.png)
 
 =============================================================================================================
 
