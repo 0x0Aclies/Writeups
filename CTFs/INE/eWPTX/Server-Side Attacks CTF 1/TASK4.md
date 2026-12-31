@@ -1,6 +1,6 @@
 # Task 4
 
-very easy challenge and we can solve it from task 1 the /admin/diagonstic internal endpoint you can add a ?cmd parameter and acieve RCE
+very easy challenge and we can solve it from task 1 the /admin/diagonstic internal endpoint you can add a ?cmd parameter and achieve RCE
 
 ![01_task](images/task4/01_task.png)
 
