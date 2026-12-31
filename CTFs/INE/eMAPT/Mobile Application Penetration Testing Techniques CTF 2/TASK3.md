@@ -6,7 +6,7 @@ from description i can determine this is an IDOR challenge
 
 =============================================================================================================
 
-just change the employee number using the same tokens
+just change the employee id number using the same tokens
 
 ![02_burp](images/task3/02_burp.png)
 
