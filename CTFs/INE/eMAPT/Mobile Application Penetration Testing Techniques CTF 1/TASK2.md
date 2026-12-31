@@ -1,13 +1,13 @@
 # Task 2
 
-<!-- Write your intro here -->
+the idea behind this challenge is always show the responses from the server and track it also different inputs lead to different outputs and you can't expect what will appear if you don't try 
 
 ![01_task](images/task2/01_task.png)
 
 =============================================================================================================
 
-<!-- Write step 2 here -->
+just visit your peofile and show the response in the burp to show the flag 😂 
 
 ![02_flag](images/task2/02_flag.png)
 
-<!-- Write your takeaway here -->
+Done
