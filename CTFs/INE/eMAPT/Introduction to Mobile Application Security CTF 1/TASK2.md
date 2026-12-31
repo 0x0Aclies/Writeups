@@ -1,6 +1,6 @@
 # Task 2
 
-our goal is to get tha access and get the users details 
+our goal is to get the access and get the users details 
 
 ![01_task](images/task2/01_task.png)
 
