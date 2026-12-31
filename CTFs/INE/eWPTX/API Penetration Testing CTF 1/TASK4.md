@@ -34,6 +34,6 @@ All flags DONE.
 
 ![06_done](images/task4/06_done.png)
 
-this Bug one of the JWT types
+This Bug is one of the JWT types
 
 Good Bye Hackers
