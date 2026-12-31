@@ -1,6 +1,8 @@
 # Task 4
 
-<!-- Write your intro here -->
+this time the WAF allow specific user-agent to Reach some endpoints i found it through static analysis for JS files 
+
+I finished Here all writeups , Enjoy
 
 ![01_task](images/task4/01_task.png)
 
