@@ -1,25 +1,27 @@
 # Task 4
 
-<!-- Write your intro here -->
+very easy challenge and we can solve it from task 1 the /admin/diagonstic inernal endpoint you can add a ?cmd parameter and acieve RCE
 
 ![01_task](images/task4/01_task.png)
 
 =============================================================================================================
 
-<!-- Write step 2 here -->
+go back to task 1
 
 ![02_term](images/task4/02_term.png)
 
 =============================================================================================================
 
-<!-- Write step 3 here -->
+try /admin/diagonstic?cmd=whoami
 
 ![03_flag](images/task4/03_flag.png)
 
+GOT the flag
+
 =============================================================================================================
 
-<!-- Write step 4 here -->
+DONE
 
 ![04_done](images/task4/04_done.png)
 
-<!-- Write your takeaway here -->
+Good Night 
