@@ -44,8 +44,8 @@ we found the flag and finished this challenge
 
 =============================================================================================================
 
-<!-- Write step 9 here -->
+we finished this CTF
 
 ![09_done](images/task4/09_done.png)
 
-<!-- Write your takeaway here -->
+Good day hackers
