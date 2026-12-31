@@ -1,6 +1,6 @@
 # Task 3
 
-This is LDAP vulnerability but i need to explain it first to understand this ctf,
+This is LDAP vulnerability but i need to explain it in the first to understand this ctf,
 
 What is LDAP : Lightweight Directory Access Protocol , a Protocol used for access directory services that contain data 
 
