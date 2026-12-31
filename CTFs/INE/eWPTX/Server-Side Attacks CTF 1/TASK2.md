@@ -1,6 +1,6 @@
 # Task 2
 
-direct challenge i explain this bug before in last task may be in injection attacks see it
+direct challenge i explain this bug before in a previous task may be in injection attacks see it
 
 ![01_task](images/task2/01_task.png)
 
