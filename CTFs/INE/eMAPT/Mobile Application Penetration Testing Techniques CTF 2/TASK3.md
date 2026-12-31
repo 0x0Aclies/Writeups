@@ -1,25 +1,24 @@
 # Task 3
 
-<!-- Write your intro here -->
+from description i can determine this is an IDOR challenge 
 
 ![01_task](images/task3/01_task.png)
 
 =============================================================================================================
 
-<!-- Write step 2 here -->
+just change the employee number using the same tokens
 
 ![02_burp](images/task3/02_burp.png)
 
 =============================================================================================================
 
-<!-- Write step 3 here -->
+to 3 nice a new employee details keep trying unitll find the flag or try use intruder 
 
 ![03_burp](images/task3/03_burp.png)
 
 =============================================================================================================
 
-<!-- Write step 4 here -->
+nice we got the flag
 
 ![04_flag](images/task3/04_flag.png)
 
-<!-- Write your takeaway here -->
