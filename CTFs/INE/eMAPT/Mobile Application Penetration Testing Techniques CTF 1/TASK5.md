@@ -8,24 +8,24 @@
 
 <!-- Write step 2 here -->
 
-![02_flag](images/task5/02_flag.png)
+![02_term](images/task5/02_term.png)
 
 =============================================================================================================
 
 <!-- Write step 3 here -->
 
-![03_done](images/task5/03_done.png)
+![03_term](images/task5/03_term.png)
 
 =============================================================================================================
 
 <!-- Write step 4 here -->
 
-![04_term](images/task5/04_term.png)
+![04_flag](images/task5/04_flag.png)
 
 =============================================================================================================
 
 <!-- Write step 5 here -->
 
-![05_term](images/task5/05_term.png)
+![05_done](images/task5/05_done.png)
 
 <!-- Write your takeaway here -->
