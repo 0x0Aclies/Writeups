@@ -64,10 +64,4 @@
 
 ![11_done](images/task4/11_done.png)
 
-=============================================================================================================
-
-<!-- Write step 12 here -->
-
-![12_done](images/task4/12_done.png)
-
 <!-- Write your takeaway here -->
