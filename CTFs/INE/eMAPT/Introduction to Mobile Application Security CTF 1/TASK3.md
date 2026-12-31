@@ -1,25 +1,25 @@
 # Task 3
 
-<!-- Write your intro here -->
+this challenge needs from us to find a function not appear in the ui but if you find and call it you will get sensitive information 
 
 ![01_task](images/task3/01_task.png)
 
 =============================================================================================================
 
-<!-- Write step 2 here -->
+nice we found a function called get legacy account info with a url contains an api key with its value let's call it 
 
 ![02_jadx](images/task3/02_jadx.png)
 
 =============================================================================================================
 
-<!-- Write step 3 here -->
+nice after calling it we found the flag 
 
 ![03_flag](images/task3/03_flag.png)
 
 =============================================================================================================
 
-<!-- Write step 4 here -->
+i took this screen to show you that we can solve the first and the third task using one search query (the power of static analysis or the recon at all )
 
 ![04_jadx](images/task3/04_jadx.png)
 
-<!-- Write your takeaway here -->
+my tip : try to think the attack like a graph not just a list of steps if you make this you can get the power of hacking
