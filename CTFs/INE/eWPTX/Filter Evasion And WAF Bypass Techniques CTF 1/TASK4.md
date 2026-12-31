@@ -1,6 +1,6 @@
 # Task 4
 
-this time the WAF allow specific user-agent to Reach some endpoints i found it through static analysis for JS files 
+this time the WAF allow specific user-agent value to Reach some endpoints i found it through static analysis for JS files 
 
 I finished Here all writeups , Enjoy
 
