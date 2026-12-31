@@ -1,6 +1,6 @@
 # Task 2
 
-<!-- Write your intro here -->
+this time the waf refused some words and characters but accepted another ones 
 
 ![01_task](images/task2/01_task.png)
 
