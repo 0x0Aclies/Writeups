@@ -6,7 +6,7 @@ the idea behind this challenge is always show the responses from the server and 
 
 =============================================================================================================
 
-just visit your peofile and show the response in the burp to show the flag 😂 
+just visit your peofile and show the response in the burp to show the flag inside debug_flag attribute 😂 
 
 ![02_flag](images/task2/02_flag.png)
 
