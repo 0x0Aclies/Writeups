@@ -1,43 +1,43 @@
 # Task 1
 
-<!-- Write your intro here -->
+we must login using j.smith and bypass the login 
 
 ![01_task](images/task1/01_task.png)
 
 =============================================================================================================
 
-<!-- Write step 2 here -->
+firstly let's get the apk and make some  static analysis 
 
 ![02_adb](images/task1/02_adb.png)
 
 =============================================================================================================
 
-<!-- Write step 3 here -->
+it takes from us username and password and check it's not null , nice
 
 ![03_jadx](images/task1/03_jadx.png)
 
 =============================================================================================================
 
-<!-- Write step 4 here -->
+nice there  is and X-user-role header note it we may need it letter.
 
 ![04_jadx](images/task1/04_jadx.png)
 
 =============================================================================================================
 
-<!-- Write step 5 here -->
+the login also expect from us a username and a password
 
 ![05_jadx](images/task1/05_jadx.png)
 
 =============================================================================================================
 
-<!-- Write step 6 here -->
+important endpoints note them also we will use them letter.
 
 ![06_jadx](images/task1/06_jadx.png)
 
 =============================================================================================================
 
-<!-- Write step 7 here -->
+try SQLI in the password value field to make it always = true 
 
 ![07_flag](images/task1/07_flag.png)
 
-<!-- Write your takeaway here -->
+nice, solved and got the flag
