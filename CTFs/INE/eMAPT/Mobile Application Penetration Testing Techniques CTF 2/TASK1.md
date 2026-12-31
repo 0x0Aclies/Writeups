@@ -36,7 +36,7 @@ important endpoints note them also we will use them letter.
 
 =============================================================================================================
 
-try SQLI in the password value field to make it always = true 
+try SQLI in the password value field to make it always = true  (we will use this token to be authenticated in coming tasks)
 
 ![07_flag](images/task1/07_flag.png)
 
