@@ -6,7 +6,7 @@ actually from the description we solve it 😂 JSON payload , non-relational (do
 
 =============================================================================================================
 
-this is the endpoint and it's accept Post method requests not Get 
+this is the endpoint and it accepts Post method requests not Get 
 
 ![02_web](images/task2/02_web.png)
 
