@@ -1,6 +1,6 @@
 # Task 1
 
-Just use encoding to bypass it and get the flag also submit it using burp cuz the it refuse to inject directly in the ui (I found a bug like this befor but the program didn't accept it)
+Just use encoding to bypass it and get the flag also submit it using burp cuz it will refuse to inject directly in the ui (I found a bug like this befor but the program didn't accept it)
 
 ![01_task](images/task1/01_task.png)
 
