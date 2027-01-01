@@ -6,7 +6,7 @@ The first CTF and its first task is very easy just run the emulator => get the a
 
 firstly i need to observe you : 
 
-1- ADB : this is a tool to communicate to the mobile using the shell window
+1- ADB : this is a tool to communicate with the mobile using the shell window
 
 2- jadx : is a tool that you can use it to open and decompress the apk file packages and files to perform your static analysis 
 
